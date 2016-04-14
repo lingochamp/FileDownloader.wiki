@@ -102,7 +102,7 @@ final FileDownloadListener queueTarget = new FileDownloadListener() {
             }
         };
 
-// The first way :
+// THE FIRST WAY:
 
 //for (String url : URLS) {
 //    FileDownloader.getImpl().create(url)
@@ -122,7 +122,7 @@ final FileDownloadListener queueTarget = new FileDownloadListener() {
 //    FileDownloader.getImpl().start(queueTarget, false);
 //}
 
-// the second way:
+// THE SECOND WAY:
 
 final FileDownloadQueueSet queueSet = new FileDownloadQueueSet(downloadListener);
 
@@ -131,16 +131,16 @@ for (int i = 0; i < count; i++) {
      tasks.add(FileDownloader.getImpl().create(Constant.URLS[i]).setTag(i + 1));
 }
 
-queueSet.disableCallbackProgressTimes(); // do not need for each task callback `FileDownloadListener#progress`,
-// we just consider which task will complete. so in this way reduce ipc will be effective optimization
+queueSet.disableCallbackProgressTimes(); // Do not need for each task callback `FileDownloadListener#progress`,
+// We just consider which task will complete. so in this way reduce ipc will be effective optimization.
 
-// each task will auto retry 1 time if download fail
+// Each task will auto retry 1 time if download fail.
 queueSet.setAutoRetryTimes(1);
 
 if (serial) {
-     // start download in serial order
+     // Start downloading in serial order.
      queueSet.downloadSequentially(tasks);
-     // if your tasks are not a list, invoke such following will more readable:
+     // If your tasks are not a list, invoke such following will more readable:
 //      queueSet.downloadSequentially(
 //              FileDownloader.getImpl().create(url).setPath(...),
 //              FileDownloader.getImpl().create(url).addHeader(...,...),
@@ -149,9 +149,9 @@ if (serial) {
 }
 
 if (parallel) {
-   // start parallel download
+   // Start parallel download.
    queueSet.downloadTogether(tasks);
-   // if your tasks are not a list, invoke such following will more readable:
+   // If your tasks are not a list, invoke such following will more readable:
 //    queueSet.downloadTogether(
 //            FileDownloader.getImpl().create(url).setPath(...),
 //            FileDownloader.getImpl().create(url).setPath(...),
