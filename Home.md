@@ -1,3 +1,3 @@
 Welcome to the FileDownloader wiki!
 
-Just look at the right sidebar.
+> The catalog at the right sidebar.
