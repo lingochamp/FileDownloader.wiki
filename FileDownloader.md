@@ -1,6 +1,6 @@
 > Automatically resume breakpoint by last downloaded file if possible default.
 
-> FileDownloader will stop task but retain download status in db by invoke `Filedownloader#pause`
+> FileDownloader will stop task but retain download status in DB by invoking `Filedownloader#pause`
 
 | function | description
 | --- | ---
