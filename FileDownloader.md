@@ -23,3 +23,5 @@
 | enableAvoidDropFrame(void) | Avoid missing screen frames, but this leads to all callbacks of FileDownloadListener do not be invoked at once when it has already achieved.
 | disableAvoidDropFrame(void) | Disable avoid missing screen frames, let all callbacks of FileDownloadListener be invoked at once when it achieve.
 | isEnabledAvoidDropFrame(void) | Has already enabled Avoid Missing Screen Frames. Default: true
+| startForeground(id:int, notification:Notification) | Configure FileDownloadService to Foreground mode，for ensure the FileDownloadService would keep alive when user removed the App from the recent apps
+| stopForeground(removeNotification:boolean) | Cancel Foreground mode in FileDownloadService
