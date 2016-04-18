@@ -14,6 +14,7 @@
 | addHeader(name:String, values:String) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
 | addHeader(line:String) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
 | removeAllHeaders(name:String) | Remove all custom request header bind with the `{name}`
+| setMinIntervalUpdateSpeed(minIntervalUpdateSpeedMs:int) | The min interval millisecond for updating the download speed in downloading process(Status equal to progress). Default 5 ms. If less than or equal to 0, will not calculate the download speed in process
 | ready(void) | Ready task( For queue task )
 | start(void) | Start task
 | pause(void) | Pause task
@@ -35,3 +36,4 @@
 | getAutoRetryTimes(void):int | Get the number of times to automatically retry
 | getRetryingTimes(void):int | Get the current number of retry
 | isSyncCallback(void):boolean | Whether sync invoke callbacks of FileDownloadListener directly on the download thread
+| getSpeed(void):int | Get the download speed. If in downloading process(status equal {@link FileDownloadStatus#progress}) : Calculating when the interval from the last calculation more than {@link #minIntervalUpdateSpeed} before each {@link FileDownloadListener#progress(BaseDownloadTask, int, int)} call-back method; If finished({@link FileDownloadStatus#isOver(int)}): Would be average speed. The scope is (connected, over). Unit: KB/s
