@@ -36,4 +36,4 @@
 | getAutoRetryTimes(void):int | Get the number of times to automatically retry
 | getRetryingTimes(void):int | Get the current number of retry
 | isSyncCallback(void):boolean | Whether sync invoke callbacks of FileDownloadListener directly on the download thread
-| getSpeed(void):int | Get the download speed. If in downloading process(status equal {@link FileDownloadStatus#progress}) : Calculating when the interval from the last calculation more than {@link #minIntervalUpdateSpeed} before each {@link FileDownloadListener#progress(BaseDownloadTask, int, int)} call-back method; If finished({@link FileDownloadStatus#isOver(int)}): Would be average speed. The scope is (connected, over). Unit: KB/s
+| getSpeed(void):int | Get the download speed for a task. If it is in processing, the speed would be real-time speed; If finished, the speed would be average speed. Unit: KB/s
