@@ -2,19 +2,19 @@
 
 | function | description
 | --- | ---
-| setPath(path:String) | Absolute path for save the download file
-| setListener(listener:FileDownloadListener) | For callback download status(pending,connected,progress,blockComplete,retry,error,paused,completed,warn)
-| setCallbackProgressTimes(times:int) | Set maximal callback times on callback `FileDownloadListener#progress`
+| setPath(path) | Absolute path for save the download file
+| setListener(listener) | For callback download status(pending,connected,progress,blockComplete,retry,error,paused,completed,warn)
+| setCallbackProgressTimes(times) | Set maximal callback times on callback `FileDownloadListener#progress`
 | setTag(tag:Object) | Sets the tag associated with this task, not be used by internal
-| setTag(key:int, tag:Object) | Sets a tag associated with this task. If the key already existed, the old tag will be replaced
-| setForceReDownload(isForceReDownload:boolean) | If set to true, will not check whether the file is downloaded by past, default false
+| setTag(key, tag:Object) | Sets a tag associated with this task. If the key already existed, the old tag will be replaced
+| setForceReDownload(boolean) | If set to true, will not check whether the file is downloaded by past, default false
 | setFinishListener(listener:FinishListener) | -
-| setAutoRetryTimes(autoRetryTimes:int) | Set the number of times to automatically retry when encounter any error, default 0
-| setSyncCallback(syncCallback:boolean) | if true will invoke callbacks of FileDownloadListener directly on the download thread(do not post the message to the ui thread), default false
-| addHeader(name:String, values:String) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
-| addHeader(line:String) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
-| removeAllHeaders(name:String) | Remove all custom request header bind with the `{name}`
-| setMinIntervalUpdateSpeed(minIntervalUpdateSpeedMs:int) | The min interval millisecond for updating the download speed in downloading process(Status equal to progress). Default 5 ms. If less than or equal to 0, will not calculate the download speed in process
+| setAutoRetryTimes(int) | Set the number of times to automatically retry when encounter any error, default 0
+| setSyncCallback(boolean) | if true will invoke callbacks of FileDownloadListener directly on the download thread(do not post the message to the ui thread), default false
+| addHeader(name, values) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
+| addHeader(line) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it works
+| removeAllHeaders(name) | Remove all custom request header bind with the `{name}`
+| setMinIntervalUpdateSpeed(int) | The min interval millisecond for updating the download speed in downloading process(Status equal to progress). Default 5 ms. If less than or equal to 0, will not calculate the download speed in process
 | ready(void) | Ready task( For queue task )
 | start(void) | Start task
 | pause(void) | Pause task
