@@ -14,10 +14,10 @@
   - [FileDownloadException](https://github.com/lingochamp/FileDownloader/wiki/FileDownloadException)
 
 ##### Others
+  - [filedownloader.properties](https://github.com/lingochamp/FileDownloader/wiki/filedownloader.properties)
   - [Attention](https://github.com/lingochamp/FileDownloader/wiki/Attention)
   - [Chunked transfer encoding data?](https://github.com/lingochamp/FileDownloader/wiki/Chunked-transfer-encoding-data%3F)
   - [Low Memory?](https://github.com/lingochamp/FileDownloader/wiki/Low-Memory%3F)
 
 ##### Contribution
 - [Welcome PR](https://github.com/lingochamp/FileDownloader/wiki/Welcome-PR)
-
