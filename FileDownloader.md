@@ -2,6 +2,8 @@
 
 > FileDownloader will stop task but retain download status in DB by invoking `Filedownloader#pause`
 
+> Maybe in the [code](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/FileDownloader.java) format would be more readable.
+
 | function | description
 | --- | ---
 | init(Context) |  Just cache `Context` in Main-Process and FileDownloader-Process.
