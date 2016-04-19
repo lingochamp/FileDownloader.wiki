@@ -11,3 +11,4 @@
 | process.non-separate | The FileDownloadService runs in the separate process ':filedownloader' as default, if you want to run the FileDownloadService in the main process, just set `true`. | false
 | download.min-progress-step | The min buffered so far bytes. Used for adjudging whether is time to sync the downloaded so far bytes to database and make sure. More small more frequent, then download more slowly, but will safer in the scene of the process is killed unexpectedly. | 65536
 | download.min-progress-time | The min buffered millisecond.Used for adjudging whether is time to sync the downloaded so far bytes to database and make sure. More small more frequent, then download more slowly, but will safer in the scene of the process is killed unexpectedly. | 2000
+| download.max-network-thread-count | The maximum network thread count for downloading simultaneously, scope[1,12] | 3
