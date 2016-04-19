@@ -1,9 +1,9 @@
 
-> If you want to use this property and don't find 'filedownloader.properties' on the root path of your project, please create a new empty file with naming 'filedownloader.properties' on there feel free.
+> You can customize the FileDownloader Engine by add `filedownloader.properties` file in your project module assets folder. For example: [/demo/src/main/assets/filedownloader.properties](https://github.com/lingochamp/FileDownloader/blob/master/demo/src/main/assets/filedownloader.properties)
 
 > Format: `keyword=value`.
 
-> Maybe in the [code format](https://github.com/lingochamp/FileDownloader/blob/master/filedownloader.properties) would be more readable.
+> Maybe in the [code format](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/util/FileDownloadProperties.java#L26) would be more readable.
 
 | keyword | description | default
 | --- | --- | ---
