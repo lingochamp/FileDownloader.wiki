@@ -27,4 +27,5 @@
 | isEnabledAvoidDropFrame(void) | Has already enabled Avoid Missing Screen Frames. Default: true
 | startForeground(id:int, notification:Notification) | Configure FileDownloadService to Foreground mode，for ensure the FileDownloadService would keep alive when user removed the App from the recent apps
 | stopForeground(removeNotification:boolean) | Cancel Foreground mode in FileDownloadService
-| setTaskCompleted(url:String, path:String, totalBytes:long) | Used to telling the FileDownloader Engine that the task with the url and the path has already completed downloading by other ways(not by FileDownloader Engine)
+| setTaskCompleted(url:String, path:String, totalBytes:long) | Used to telling the FileDownloader Engine that the task with the url and the path has already completed downloading by other ways(not by the FileDownloader Engine).
+| setTaskCompleted(taskAtomList:List<FileDownloadTaskAtom>) | Used to telling the FileDownloader Engine that a bulk of tasks have already downloaded by other ways(not by the FileDownloader Engine).
