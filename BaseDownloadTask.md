@@ -39,3 +39,4 @@
 | getRetryingTimes | Get the current number of retry
 | isSyncCallback | Whether sync invokes callbacks of FileDownloadListener directly on the download thread
 | getSpeed | Get the download speed for a task. If it is in processing, the speed would be real-time speed; If finished, the speed would be average speed. Unit: KB/s
+| isUsing | Whether this task object has already started and used in FileDownload Engine
