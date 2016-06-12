@@ -6,7 +6,9 @@
 | --- | ---
 | setPath | Absolute path for save the download file
 | setListener | For callback download status(pending,connected,progress,blockComplete,retry,error,paused,completed,warn)
-| setCallbackProgressTimes | Set maximal callback times on callback `FileDownloadListener#progress`
+| setCallbackProgressTimes | Set the maximal callback count of `FileDownloadListener#progress` during the entire process of downloading
+| setCallbackProgressIgnored | Ignore all callbacks of `FileDownloadListener#progress` during the entire process of downloading
+| setCallbackProgressMinInterval | Set the minimum time interval between each callback of `FileDownloadListener#progress`
 | setTag(object) | Sets the tag associated with this task, not be used by internal
 | setTag(key,object) | Sets a tag associated with this task. If the key already existed, the old tag will be replaced
 | setForceReDownload | If set to true, will not check whether the file is downloaded by past, default false
@@ -22,7 +24,8 @@
 | pause | Pause task
 | getId | Get download id (generate by Url & path)
 | getUrl | Get download Url
-| getCallbackProgressTimes | Get maximal callback times on callback `FileDownloadListener#progress`
+| getCallbackProgressTimes | Get the maximal callback count of `FileDownloadListener#progress` during the entire process of downloading
+| getCallbackProgressMinInterval | Get the minimum time interval between each callback of `FileDownloadListener#progress`
 | getPath(void) | Get absolute path for save the download file
 | getListener | Get current listener
 | getSoFarBytes | Get already downloaded bytes
