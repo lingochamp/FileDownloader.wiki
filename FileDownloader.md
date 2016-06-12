@@ -8,6 +8,7 @@
 | --- | ---
 | init(Context) |  Just cache `Context` in Main-Process and FileDownloader-Process.
 | init(Context, OkHttpClientCustomMaker) |  Cache `Context` in Main-Process and FileDownloader-Process, and init the OkHttpClient in FileDownloader-Process when FileDownloader-Process is launching.
+| init(Context, OkHttpClientCustomMaker, maxNetworkThreadCount:int) |  Cache `Context` in Main-Process and FileDownloader-Process, and init the OkHttpClient and init the network thread pool with provided maxNetworkThreadCount in FileDownloader-Process when FileDownloader-Process is launching.
 | create(url:String) | Create a download task
 | start(listener:FileDownloadListener, isSerial:boolean) | Start the download queue by the same listener(maybe do not need callback each task's `FileDownloadListener#progress` in this case, then set `setCallbackProgressTimes(0)` is effective optimization)
 | pause(listener:FileDownloadListener) | Pause the download queue by the same listener
@@ -29,3 +30,4 @@
 | stopForeground(removeNotification:boolean) | Cancel Foreground mode in FileDownloadService
 | setTaskCompleted(url:String, path:String, totalBytes:long) | Used to telling the FileDownloader Engine that the task with the url and the path has already completed downloading by other ways(not by the FileDownloader Engine).
 | setTaskCompleted(taskAtomList:List<FileDownloadTaskAtom>) | Used to telling the FileDownloader Engine that a bulk of tasks have already downloaded by other ways(not by the FileDownloader Engine).
+| setMaxNetworkThreadCount(count:int) | Set the max network thread count, what is the number of simultaneous downloads in FileDownloader.
