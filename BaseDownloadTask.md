@@ -4,7 +4,8 @@
 
 | function | description
 | --- | ---
-| setPath | Absolute path for save the download file
+| setPath(path:String) | Absolute path for save the download file
+| setPath(path:String, pathAsDirectory:boolean) | If `pathAsDirectory` is `true`, the `path` would be the absolute directory to store the downloading file, and the `filename` will be found in `contentDisposition` from the `response#header` as default
 | setListener | For callback download status(pending,connected,progress,blockComplete,retry,error,paused,completed,warn)
 | setCallbackProgressTimes | Set the maximal callback count of `FileDownloadListener#progress` during the entire process of downloading
 | setCallbackProgressIgnored | Ignore all callbacks of `FileDownloadListener#progress` during the entire process of downloading
@@ -26,7 +27,8 @@
 | getUrl | Get download Url
 | getCallbackProgressTimes | Get the maximal callback count of `FileDownloadListener#progress` during the entire process of downloading
 | getCallbackProgressMinInterval | Get the minimum time interval between each callback of `FileDownloadListener#progress`
-| getPath(void) | Get absolute path for save the download file
+| getPath(void) | Get the absolute file path or the absolute directory.
+| isPathAsDirectory(void) | Whether the result of `getPath()` is a `directory` path or `directory/filename` path
 | getListener | Get current listener
 | getSoFarBytes | Get already downloaded bytes
 | getTotalBytes | Get file total bytes
