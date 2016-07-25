@@ -18,6 +18,6 @@
   - [Attention](https://github.com/lingochamp/FileDownloader/wiki/Attention)
   - [Chunked transfer encoding data?](https://github.com/lingochamp/FileDownloader/wiki/Chunked-transfer-encoding-data%3F)
   - [Low Memory?](https://github.com/lingochamp/FileDownloader/wiki/Low-Memory%3F)
-
+  - [Proguard Rules](https://github.com/lingochamp/FileDownloader/wiki/Proguard-rules)
 ##### Contribution
 - [Welcome PR](https://github.com/lingochamp/FileDownloader/wiki/Welcome-PR)
