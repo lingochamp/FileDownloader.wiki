@@ -14,6 +14,7 @@
 | pause(listener:FileDownloadListener) | Pause the download queue by the same listener
 | pauseAll(void) | Pause all task
 | pause(downloadId) | Pause the download task by the downloadId
+| clear(downloadId, targetFilePath) | clear the data with the task id in the filedownloader database
 | getSoFar(downloadId) | Get downloaded so far bytes by the downloadId
 | getTotal(downloadId) | Get file total bytes by the downloadId
 | bindService(void) | Bind & start `:filedownloader` process manually(Do not need, will bind & start automatically by Download Engine if real need)
