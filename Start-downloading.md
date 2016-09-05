@@ -109,7 +109,8 @@ final FileDownloadListener queueTarget = new FileDownloadListener() {
 //            .setCallbackProgressTimes(0) // why do this? in here i assume do not need for each task callback `FileDownloadListener#progress`,
 // we just consider which task will complete. so in this way reduce ipc will be effective optimization
 //            .setListener(queueTarget)
-//            .ready();
+//            .asInQueueTask();
+//            .enqueue();
 //}
 
 //if(serial){
