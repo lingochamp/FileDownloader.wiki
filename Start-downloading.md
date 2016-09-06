@@ -63,7 +63,7 @@ FileDownloader.getImpl().create(url)
 
 To start downloading task queue in serial or parallel.
 
-```
+```java
 final FileDownloadListener queueTarget = new FileDownloadListener() {
             @Override
             protected void pending(BaseDownloadTask task, int soFarBytes, int totalBytes) {
