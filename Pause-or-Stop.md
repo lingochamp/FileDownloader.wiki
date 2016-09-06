@@ -3,7 +3,7 @@ For FileDownloader, only one interface `pause` to cover both **Pause** and **Sto
 
 #### Best Practice
 
-```
+```java
 // Pause a queue.
 FileDownloader.getImpl().pause(listener);
 
