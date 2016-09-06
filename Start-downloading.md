@@ -1,6 +1,6 @@
 #### Simple try:
 
-```
+```java
 FileDownloader.getImpl().create(url)
          .setPath(path)
          .setListener(listener)
@@ -13,7 +13,7 @@ FileDownloader.getImpl().create(url)
 
 #### Start a download task
 
-```
+```java
 FileDownloader.getImpl().create(url)
         .setPath(path)
         .setListener(new FileDownloadListener() {
