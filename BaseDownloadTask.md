@@ -20,6 +20,7 @@
 | addHeader(line) | Add custom request header to the task. Attention: We have already handled ETag, and will add `If-Match` & `Range` value if it is exist
 | removeAllHeaders | Remove all custom request header bind with the `{name}`
 | setMinIntervalUpdateSpeed | The min interval millisecond for updating the download speed in the downloading process(Status equal to progress). Default 5 ms. If less than or equal to 0, will not calculate the download speed in process
+| setWifiRequired | Set whether the task only allows downloading on the wifi network type. Default `false`
 | asInQueueTask | Declare the task is a queue task, what will be assembled by a queue which makes up of the same `listener` task and there is a method `InQueueTask#enqueue()` to enqueue this task to the global queue to ready for being assembled by the queue. The operation of method `InQueueTask#enqueue()` is the same to the Deprecated method `BaseDownloadTask#ready()`, we wrap the `ready()` method in this way just want you to know clearly: Only if the task belongs to a queue, you need to invoke this method otherwise if this task is an isolated task but you invoke this method, it's wrong and you will receive an exception(More detail reason please move to the exception thrown in `DownloadTask#start`)
 | start | Start task
 | pause | Pause task
@@ -45,3 +46,4 @@
 | isSyncCallback | Whether sync invokes callbacks of FileDownloadListener directly on the download thread
 | getSpeed | Get the download speed for a task. If it is in processing, the speed would be real-time speed; If finished, the speed would be average speed. Unit: KB/s
 | isUsing | Whether this task object has already started and used in FileDownload Engine
+| isWifiRequired | Whether this task has been set only allows downloading on the wifi network type
