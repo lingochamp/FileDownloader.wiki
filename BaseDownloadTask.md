@@ -1,6 +1,6 @@
 > For example: `FileDownloader.create(URL).setPath(xxx).setListener(xxx).start()`
 
-> You can get more readable description from [here](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/BaseDownloadTask.java#L125)
+> You can get more readable description from [here](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/BaseDownloadTask.java)
 
 | function | description
 | --- | ---
