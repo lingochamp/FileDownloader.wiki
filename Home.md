@@ -2,7 +2,7 @@ Welcome to the FileDownloader wiki!
 
 > The catalog at the right sidebar.
 
-- If you want the FileDownloadService runs in the main process to reduce I/O by IPC, configure the `process.non-separate` in [filedownloader.properties](https://github.com/lingochamp/FileDownloader/wiki/filedownloader.properties).
+- If you want to improve the download speed in FileDownloader refs [here](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial).
 
 ---
 
