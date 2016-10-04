@@ -4,7 +4,7 @@ FileDownloader is installed by adding the following dependency to your build.gra
 
 ```groovy
 dependencies {
-    compile 'com.liulishuo.filedownloader:library:1.1.5'
+    compile 'com.liulishuo.filedownloader:library:1.2.0'
 }
 ```
 
