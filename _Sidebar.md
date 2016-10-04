@@ -12,6 +12,7 @@
   - [FileDownloadUtils](https://github.com/lingochamp/FileDownloader/wiki/FileDownloadUtils)
   - [FileDownloadNotificationHelper](https://github.com/lingochamp/FileDownloader/wiki/FileDownloadNotificationHelper)
   - [FileDownloadException](https://github.com/lingochamp/FileDownloader/wiki/FileDownloadException)
+  - [InitCustomMaker](https://github.com/lingochamp/FileDownloader/wiki/InitCustomMaker)
 
 ##### Others
   - [filedownloader.properties](https://github.com/lingochamp/FileDownloader/wiki/filedownloader.properties)
