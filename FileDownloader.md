@@ -7,8 +7,7 @@
 | function | description
 | --- | ---
 | init(Context) |  Just cache `Context` in Main-Process and FileDownloader-Process.
-| init(Context, OkHttpClientCustomMaker) |  Cache `Context` in Main-Process and FileDownloader-Process, and init the OkHttpClient in FileDownloader-Process when FileDownloader-Process is launching.
-| init(Context, OkHttpClientCustomMaker, maxNetworkThreadCount:int) |  Cache `Context` in Main-Process and FileDownloader-Process, and init the OkHttpClient and init the network thread pool with provided maxNetworkThreadCount in FileDownloader-Process when FileDownloader-Process is launching.
+| init(Context, InitCustomMaker) |  Cache `Context` in Main-Process and FileDownloader-Process, and initialize the FileDownloadService with the InitCustomMaker in FileDownloader-Process when FileDownloader-Process is launching.
 | create(url:String) | Create a download task
 | start(listener:FileDownloadListener, isSerial:boolean) | Start the download queue by the same listener(maybe do not need callback each task's `FileDownloadListener#progress` in this case, then set `setCallbackProgressTimes(0)` is effective optimization)
 | pause(listener:FileDownloadListener) | Pause the download queue by the same listener
