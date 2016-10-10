@@ -8,6 +8,8 @@ Welcome to the FileDownloader wiki!
 
 ### Code Quick view:
 
+> [Java Doc Website](https://fd.dreamtobe.cn)
+
 #### Message:
 
 - **Model**: MessageSnapshot.java、SmallMessageSnapshot.java、LargeMessageSnapshot.java
