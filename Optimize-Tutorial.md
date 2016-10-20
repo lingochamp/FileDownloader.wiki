@@ -62,3 +62,4 @@ Since the `FileDownloadBufferedOutputStream` uses `BufferedOutputStream` as the 
 - `FileDownloader#disableAvoidDropFrame()`
 - `BaseDownloadTask#addFinishListener(FinishListener)` instead of `BaseDownloadTask#setListener(FileDownloadListener)`
 - `BaseDownloadTask#setSyncCallback(true)`
+- `download.min-progress-step`、`download.min-progress-time` in `filedownloader.properties`
