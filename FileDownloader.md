@@ -33,3 +33,4 @@
 | setTaskCompleted(url:String, path:String, totalBytes:long) | Used to telling the FileDownloader Engine that the task with the url and the path has already completed downloading by other ways(not by the FileDownloader Engine).
 | setTaskCompleted(taskAtomList:List<FileDownloadTaskAtom>) | Used to telling the FileDownloader Engine that a bulk of tasks have already downloaded by other ways(not by the FileDownloader Engine).
 | setMaxNetworkThreadCount(count:int) | Set the max network thread count, what is the number of simultaneous downloads in FileDownloader.
+| clearAllTaskData(void) | Clear all data in the `filedownloader` database
