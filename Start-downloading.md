@@ -164,3 +164,5 @@ if (parallel) {
 queueSet.start();
 
 ```
+
+> For managing the serial task queue dynamically please Refs: [FileDownloadSerialQueue](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/util/FileDownloadSerialQueue.java).
