@@ -1,1 +1,1 @@
-- Get Tasks List? "unbind" Activity? Manage Tasks?: Please Ref here: https://github.com/lingochamp/FileDownloader/issues/103#issuecomment-209173124
+- Get Tasks List? "unbind" Activity? Manage Tasks?: Please Ref [here](https://github.com/lingochamp/FileDownloader/issues/103#issuecomment-209173124)
