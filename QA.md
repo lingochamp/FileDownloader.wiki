@@ -1,2 +1,3 @@
 - Get Tasks List? "unbind" Activity? Manage Tasks?: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/103#issuecomment-209173124)
 - Set frequence of the `FileDownloadListener#progress` callback: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374)
+- Start downloading automatically when network reconnected from disconnected state: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/396#issuecomment-260530992)
