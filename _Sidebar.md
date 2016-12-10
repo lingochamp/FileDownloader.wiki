@@ -22,6 +22,7 @@
   - [Proguard Rules](https://github.com/lingochamp/FileDownloader/wiki/Proguard-rules)
   - [Optimize Tutorial](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial)
   - [Can't download from some Urls](https://github.com/lingochamp/FileDownloader/wiki/Can't-download-for-some-Urls%3F)
+  - [QA](https://github.com/lingochamp/FileDownloader/wiki/qa)
 
 ##### Contribution
 - [Welcome PR](https://github.com/lingochamp/FileDownloader/wiki/Welcome-PR)
