@@ -1,4 +1,5 @@
-- Get Tasks List? "unbind" Activity? Manage Tasks?: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/103#issuecomment-209173124)
-- Set frequence of the `FileDownloadListener#progress` callback: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374)、[中文-1](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237133750)、[中文-2](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237135248)、[中文-3](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237138109)
-- Start downloading automatically when network reconnected from disconnected state: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/396#issuecomment-260530992)
-- How to import FileDownloader to the eclipse?: Please ref [here](https://github.com/lingochamp/FileDownloader/blob/develop/art/filedownloader-eclipse.jpg)
+- **Get Tasks List?** "unbind" Activity? Manage Tasks?: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/103#issuecomment-209173124)
+- **Set frequence of the `FileDownloadListener#progress` callback**: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374)、[中文-1](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237133750)、[中文-2](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237135248)、[中文-3](https://github.com/lingochamp/FileDownloader/issues/246#issuecomment-237138109)
+- **Start downloading automatically when network reconnected** from disconnected state: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/396#issuecomment-260530992)
+- How to import FileDownloader to the **eclipse**?: Please ref [here](https://github.com/lingochamp/FileDownloader/blob/develop/art/filedownloader-eclipse.jpg)
+- **Dynamic Url for the same task?** : please follow this issue: #224
