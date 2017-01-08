@@ -1,6 +1,6 @@
 We covered all low memory cases follow [Processes and Threads](http://developer.android.com/guide/components/processes-and-threads.html), just feel free to use the FileDownloader, it will be following yours expect.
 
-## UI PROCESS
+## I. UI PROCESS
 
 > FileDownloader has very little data in this process, it just some running tasks objects.
 
@@ -24,7 +24,7 @@ When the UI process has been killed, the FileDownloadService will continue to do
 
 **Rescue Experience**: You can feel free to start all tasks like before when your application is launched after that, and now you can receive all callbacks from now on normally.
 
-### DOWNLOAD PROCESS:
+## II. DOWNLOAD PROCESS:
 
 > There is also very little memory is occupied on the Download process.
 
