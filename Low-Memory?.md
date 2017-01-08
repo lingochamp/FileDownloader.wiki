@@ -14,7 +14,7 @@ This is a normal case. If your application is back to the background, the proces
 
 1. When there are tasks running on Serial-Queue: When the UI process has been killed, the FileDownloadService Process(which is a service process) will continue to download some tasks have been posted to the FileDownloadService( you have received `pending` status for it ) and some tasks have not been posted to the FileDownloadService will be interrupted. **Rescue Experience**: You can feel free to start the whole Serial-Queue again like before when your application is launched after that, FileDownloader will continue to download.
 
-2. When there are tasks running in parallel: When the UI process has been killed, the FileDownloadService will continue to download all tasks( because of they are all downloading in parallel and the action of posting task to FileDownloadService is very short ), but because of the UI process is missing, so you can't receive any callback now. **Rescue Experience**: You can feel free to start all tasks like before, and now you can receive all callbacks from now on normally.
+2. When there are tasks running in parallel: When the UI process has been killed, the FileDownloadService will continue to download all tasks( because of they are all downloading in parallel and the action of posting task to FileDownloadService is very short ), but because of the UI process is missing, so you can't receive any callback now. **Rescue Experience**: You can feel free to start all tasks like before when your application is launched after that, and now you can receive all callbacks from now on normally.
 
 ### DOWNLOAD PROCESS:
 
