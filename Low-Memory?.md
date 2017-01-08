@@ -8,17 +8,17 @@ We covered all low memory cases follow [Processes and Threads](http://developer.
 
 This case is almost impossible.
 
-#### UI Process is killed when it is [Background process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html)
+### UI Process is killed when it is [Background process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html)
 
 This is a normal case. If your application is back to the background, the process is a background process, the system can kill them at any time to reclaim memory for a foreground, visible, or service process, so FileDownloader has been handled this case split to two situations:
 
-##### 1. When there are tasks running on Serial-Queue
+#### 1. When there are tasks running on Serial-Queue
 
 When the UI process has been killed, the FileDownloadService Process(which is a service process) will continue to download some tasks have been posted to the FileDownloadService( you have received `pending` status for it ) and some tasks have not been posted to the FileDownloadService will be interrupted. 
 
 **Rescue Experience**: You can feel free to start the whole Serial-Queue again like before when your application is launched after that, FileDownloader will continue to download.
 
-##### 2. When there are tasks running in parallel
+#### 2. When there are tasks running in parallel
 
 When the UI process has been killed, the FileDownloadService will continue to download all tasks( because of they are all downloading in parallel and the action of posting task to FileDownloadService is very short ), but because of the UI process is missing, so you can't receive any callback now. 
 
