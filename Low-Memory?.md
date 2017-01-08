@@ -22,4 +22,4 @@ This is a normal case. If your application is back to the background, the proces
 
 The Download process is always a service process unless you invoke `FileDownloader#unBindService`or `FileDownloader#unBindServiceIfIdle` to let it become an empty process(the system kill this kind of process very often), or you invoke `FileDownloader#startForeground()` to let it become a foreground process(the system will keep this kind of process alive as far as possible).
 
-If the Download process is killed when there are some tasks is downloading, because the FileDownloadService is `START_STICKY` Service, so the service will be restarted immediately, and in this time, if your UI process is alive, we have stored all interrupted tasks in the UI process, so we will try to continue to download all interrupted tasks.
+If the Download process is killed when there are some tasks is downloading, because the FileDownloadService is `START_STICKY` service, so the service will be restarted immediately, and in this time, if your UI process is alive, we have stored all interrupted tasks in the UI process, so we will try to continue to download all interrupted tasks.
