@@ -4,11 +4,11 @@ We covered all low memory cases follow [Processes and Threads](http://developer.
 
 > FileDownloader has very little data in this process, it just some running tasks objects.
 
-### UI Process is killed when it is [Foreground process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html)
+### UI Process is killed when it is [Foreground process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html) by the system
 
 This case is almost impossible.
 
-### UI Process is killed when it is [Background process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html)
+### UI Process is killed when it is [Background process](http://developer.android.com/intl/zh-cn/guide/components/processes-and-threads.html) by the system
 
 This is a normal case. If your application is back to the background, the process is a background process, the system can kill them at any time to reclaim memory for a foreground, visible, or service process, so FileDownloader has been handled this case split to two situations:
 
