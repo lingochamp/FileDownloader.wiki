@@ -3,7 +3,7 @@ Welcome to the FileDownloader wiki!
 > The catalog at the right sidebar.
 
 - If you want to improve the download speed in FileDownloader refs [here](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial).
-
+- Worry about the process is killed when there are tasks is running? move to [Low Memory?](https://github.com/lingochamp/FileDownloader/wiki/Low-Memory%3F) post.
 ---
 
 ### Code Quick view:
