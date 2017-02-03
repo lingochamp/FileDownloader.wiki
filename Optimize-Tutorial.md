@@ -55,6 +55,10 @@ and set `file.non-pre-allocation=true` in [filedownloader.properties](https://gi
 Since the `FileDownloadBufferedOutputStream` uses `BufferedOutputStream` as the output stream component which doesn't support the `seek` function, if FileDownloader pre-allocates file size at the beginning of the download, it will can not be resumed from the breakpoint. If you need FileDownloader can pre-allocates the entire length file in the very beginning of download for preventing occur `FileDownloadOutOfSpaceException` during the downloading process, you have to give up this optimization to use the default output stream component, or implement you own output stream component.
 
 
+## 4. Custmoize your own other component
+
+More detail please move to [here](https://github.com/lingochamp/FileDownloader/wiki/Open-Customized-Component).
+
 ---
 
 ## Others
