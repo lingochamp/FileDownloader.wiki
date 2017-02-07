@@ -8,6 +8,8 @@ From now on, FileDownloader support following components to be customized by you
 
 ### How to valid it?
 
+> [中文文档](https://github.com/lingochamp/FileDownloader/issues/469#issuecomment-277887555)
+
 Just create your own `DownloadMgrInitialParams.InitCustomMaker` and put those customized components to it, finally init the FileDownloader with it: [FileDownloader#init](https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/FileDownloader.java#L62)
 
 #### Step 1 
