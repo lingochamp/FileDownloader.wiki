@@ -14,7 +14,7 @@ Just create your own `DownloadMgrInitialParams.InitCustomMaker` and put those cu
 
 #### Step 1 
 
-Implementing your own customized component if you want refer the default-impl.
+Implementing your own customized component if you want. P.S: You can refer the default-impl.
 
 #### Step 2
 
