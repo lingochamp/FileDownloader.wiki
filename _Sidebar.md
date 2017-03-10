@@ -4,7 +4,7 @@
 - [Start downloading](https://github.com/lingochamp/FileDownloader/wiki/Start-downloading)
 - [Pause or Stop](https://github.com/lingochamp/FileDownloader/wiki/Pause-or-Stop)
 - [Get the internal stored data](https://github.com/lingochamp/FileDownloader/wiki/Get-the-internal-stored-data)
-- [Customized component](https://github.com/lingochamp/FileDownloader/wiki/Open-customize-component)
+- [Customizable Component](https://github.com/lingochamp/FileDownloader/wiki/Open-Customized-Component)
 - Interface
   - [FileDownloader](https://github.com/lingochamp/FileDownloader/wiki/FileDownloader)
   - [BaseDownloadTask](https://github.com/lingochamp/FileDownloader/wiki/BaseDownloadTask)
@@ -23,7 +23,6 @@
   - [Proguard Rules](https://github.com/lingochamp/FileDownloader/wiki/Proguard-rules)
   - [Optimize Tutorial](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial)
   - [Can't download from some Urls](https://github.com/lingochamp/FileDownloader/wiki/Can't-download-for-some-Urls%3F)
-  - [Open Customized Component](https://github.com/lingochamp/FileDownloader/wiki/Open-Customized-Component)
   - [QA](https://github.com/lingochamp/FileDownloader/wiki/qa)
 
 ##### Contribution
