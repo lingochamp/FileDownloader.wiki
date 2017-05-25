@@ -24,6 +24,7 @@
   - [Optimize Tutorial](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial)
   - [Can't download from some Urls](https://github.com/lingochamp/FileDownloader/wiki/Can't-download-for-some-Urls%3F)
   - [QA](https://github.com/lingochamp/FileDownloader/wiki/qa)
+  - [processing callback frequency](https://github.com/lingochamp/FileDownloader/wiki/processing-callback-frequency)
 
 ##### Contribution
 - [Welcome PR](https://github.com/lingochamp/FileDownloader/wiki/Welcome-PR)
