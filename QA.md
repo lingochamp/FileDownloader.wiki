@@ -17,3 +17,6 @@
 - 获取服务连接状态可以是: `FileDownloader#isServiceConnected`
 - 进行一些与服务连接有关的调用，可以通过以下方法辅助: `FileDownloader#insureServiceBind`、`FileDownloader#insureServiceBindAsync`、`FileDownloader#bindService(Runnable)`.
 
+> 3. 不执行下载就无法获取sofar和total？
+
+参考[这里](https://github.com/lingochamp/FileDownloader/issues/572#issuecomment-303915958)
