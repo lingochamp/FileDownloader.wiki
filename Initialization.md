@@ -34,4 +34,4 @@ public XXApplication extends Application{
 
 ---
 
-- [不用担心`init`方法并不会做多余的事，只会缓存相关变量](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374): DO NOT worry about the work on `init` because we just use this method to hold `ApplicationContext` and `InitCustomMaker`
+- [不用担心`init`方法并不会做多余的事，只会缓存相关变量](https://github.com/lingochamp/FileDownloader/issues/482#issuecomment-280831901): DO NOT worry about the work on `init` because we just use this method to hold `ApplicationContext` and `InitCustomMaker`
