@@ -13,7 +13,7 @@ The default connection count strategy for each task, you can customize it throug
 - two connections: file length [1MB, 5MB)
 - three connections: file length [5MB, 50MB)
 - four connections: file length [50MB, 100MB)
-- five connections: file length [100MB, -]
+- five connections: file length [100MB, -)
 
 ### How to valid it?
 
