@@ -7,6 +7,13 @@ From now on, FileDownloader support following components to be customized by you
 | Database | [FileDownloadDatabase][FileDownloadDatabase-java-link] | [DefaultDatabaseImpl][DefaultDatabaseImpl-java-link]
 | ConnectionCountAdapter | [ConnectionCountAdapter][ConnectionCountAdapter-java-link] | [DefaultConnectionCountAdapter][DefaultConnectionCountAdapter-java-link]
 
+The default connection count strategy for each task, you can customize it through `ConnectionCountAdapter`:
+
+- one connection: file length [0, 1MB)
+- two connections: file length [1MB, 5MB)
+- three connections: file length [5MB, 50MB)
+- four connections: file length [50MB, 100MB)
+- five connections: file length [100MB, -]
 
 ### How to valid it?
 
