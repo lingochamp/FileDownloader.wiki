@@ -1,3 +1,15 @@
+---
+
+Since the new architecture support multi-connection I test on my home, it can use all resources on my network (the broadband on my home is 100Mb/s):
+
+36MB file can be finished on about 3.082s:
+
+![image](https://cloud.githubusercontent.com/assets/6176417/26762628/065dbcee-4978-11e7-9265-a2267a000708.png)
+
+![image](https://cloud.githubusercontent.com/assets/6176417/26762651/68ad76c8-4978-11e7-9eed-821f73efe536.png)
+
+---
+
 ## 1. `process.non-separate=true`
 
 Through set `process.non-separate=true` in [filedownloader.properties](https://github.com/lingochamp/FileDownloader/wiki/filedownloader.properties) to let the FileDownloader service runs in the main process.
