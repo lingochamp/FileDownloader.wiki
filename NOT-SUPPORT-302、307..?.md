@@ -4,4 +4,8 @@ But FileDownloader support [CUSTOMIZE COMPONENTS](https://github.com/lingochamp/
 
 ## The simplest way
 
-import the component [filedownloader-okhttp3-connection](https://github.com/Jacksgong/filedownloader-okhttp3-connection) to support 302、307、etc Redirect cases.
+import the component [filedownloader-okhttp3-connection](https://github.com/Jacksgong/filedownloader-okhttp3-connection) to support 302、307、etc Redirect cases
+
+---
+
+- [中文](https://github.com/lingochamp/FileDownloader/issues/582#issuecomment-306368413)
