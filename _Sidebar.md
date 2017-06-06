@@ -23,6 +23,7 @@
   - [Proguard Rules](https://github.com/lingochamp/FileDownloader/wiki/Proguard-rules)
   - [Optimize Tutorial](https://github.com/lingochamp/FileDownloader/wiki/Optimize-Tutorial)
   - [Can't download from some Urls](https://github.com/lingochamp/FileDownloader/wiki/Can't-download-for-some-Urls%3F)
+  - [NOT SUPPORT 302、307?](https://github.com/lingochamp/FileDownloader/wiki/NOT-SUPPORT-302%E3%80%81307..%3F)
   - [QA](https://github.com/lingochamp/FileDownloader/wiki/qa)
   - [processing callback frequency](https://github.com/lingochamp/FileDownloader/wiki/processing-callback-frequency)
 
