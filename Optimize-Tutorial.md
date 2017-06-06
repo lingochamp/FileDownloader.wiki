@@ -44,7 +44,7 @@ You will not receive any `FileDownloadListener#progress` method callback during 
 
 If you indeed care about the downloading `progress` during the downloading process, maybe you need alternative `BaseDownloadTask#setCallbackProgressTimes` and `BaseDownloadTask#setCallbackProgressMinInterval`.
 
-~~ ## 3. `FileDownloadBufferedOutputStream` with `file.non-pre-allocation=true` ~~
+## ~~3. `FileDownloadBufferedOutputStream` with `file.non-pre-allocation=true`~~
 
 #### NOT RECOMMEND ANYMORE, because `FileDownloadBufferedOutputStream` can't support seek, what means FileDownloader can't download file on the multi-connections(the multi-connections feature is supported since `v1.5.0`).
 
