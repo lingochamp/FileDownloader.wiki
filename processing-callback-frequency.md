@@ -1,4 +1,4 @@
-Please ref [here](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374)
+Please ref [here](https://github.com/lingochamp/FileDownloader/issues/336#issuecomment-250646374) or [here](https://github.com/lingochamp/FileDownloader/issues/557#issuecomment-307994798)
 
 ---
 
