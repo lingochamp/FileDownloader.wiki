@@ -4,6 +4,7 @@
 - How to import FileDownloader to the **eclipse**?: Please ref [here](https://github.com/lingochamp/FileDownloader/blob/develop/art/filedownloader-eclipse.jpg)
 - **Dynamic Url for the same task?** : please follow this issue: [#224](https://github.com/lingochamp/FileDownloader/issues/246)
 - **getSoFar and getTotal not work correctly?**: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/579#issuecomment-303930347)
+- **Long delay before download starts?**: Please ref [here](https://github.com/lingochamp/FileDownloader/issues/557#issuecomment-307994798)
 
 ---
 
