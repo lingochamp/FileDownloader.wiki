@@ -21,3 +21,7 @@
 > 3. 不执行下载就无法获取sofar和total？
 
 参考[这里](https://github.com/lingochamp/FileDownloader/issues/572#issuecomment-303915958)
+
+> 4. 不支持https?
+
+支持的，具体可以参看[这里](https://github.com/lingochamp/FileDownloader/issues/437#issuecomment-270825192)
