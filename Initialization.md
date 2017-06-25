@@ -14,4 +14,4 @@ If you want to register your own customize components for FileDownloader please 
 
 ---
 
-- [不用担心`init`方法并不会做多余的事，只会缓存相关变量](https://github.com/lingochamp/FileDownloader/issues/482#issuecomment-280831901): DO NOT worry about the work on `setupOnApplicationOnCreate` or `setup` because we just use this method to hold `ApplicationContext` and `InitCustomMaker`
+- [不用担心`setup`方法并不会做多余的事，只会缓存相关变量](https://github.com/lingochamp/FileDownloader/issues/482#issuecomment-280831901): DO NOT worry about the work on `setupOnApplicationOnCreate` or `setup` because we just use this method to hold `ApplicationContext` and `InitCustomMaker`
