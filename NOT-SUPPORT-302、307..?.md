@@ -1,3 +1,7 @@
+### SINCE V1.5.7, FileDownloader handle all cases of Redirect(300、301、302、303、307、308) internal, so you don't worry about this thing anymore.
+
+---
+
 In the old version(before v1.3.9), the redirect has been handled by okHttp(we will use the final url to fetch data-stream after redirect).
 
 **But in the latest version**, since FileDownloader no longer dependent the okHttp, and the default connection component is `FileDownloadUrlConnection` which just use `URL#openConnection`, it doesn't handle redirect-state.
