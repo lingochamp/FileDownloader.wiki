@@ -6,8 +6,8 @@
 
 | function | description
 | --- | ---
-| init(Context) |  Just cache `Context` in Main-Process and FileDownloader-Process.
-| init(Context, InitCustomMaker) |  Cache `Context` in Main-Process and FileDownloader-Process, and initialize the FileDownloadService with the InitCustomMaker in FileDownloader-Process when FileDownloader-Process is launching.
+| setup(Context) |  You can invoke this method anytime before you using the FileDownloader.
+| setupOnApplicationOnCreate(application):InitCustomMaker |  Using this method to setup the FileDownloader only you want to register your own customize components for Filedownloader, otherwise just using `setup(Context` instead.
 | create(url:String) | Create a download task
 | start(listener:FileDownloadListener, isSerial:boolean) | Start the download queue by the same listener(maybe do not need callback each task's `FileDownloadListener#progress` in this case, then set `setCallbackProgressTimes(0)` is effective optimization)
 | pause(listener:FileDownloadListener) | Pause the download queue by the same listener
