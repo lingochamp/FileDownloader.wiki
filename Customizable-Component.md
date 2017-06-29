@@ -29,13 +29,14 @@ Implementing your own customized component if you want. P.S: You can refer the d
 
 #### Step 2
 
-Putting it into FileDownloader when you `init` the FileDownloader:
+Putting it into FileDownloader when you `setup` the FileDownloader on the `Application#onCreate` method:
 
 ```java
-FileDownloader.init(getApplicationContext(), new DownloadMgrInitialParams.InitCustomMaker()
+FileDownloader.setupOnApplicationOnCreate(this)
         .database(/*You can put your customized database component here*/)
         .outputStreamCreator(/*You can put your customized output-stream component here*/)
-        .connectionCreator(/*You can put your customized connection component here*/));
+        .connectionCreator(/*You can put your customized connection component here*/)
+        .commit();
 ```
 
 #### Others
