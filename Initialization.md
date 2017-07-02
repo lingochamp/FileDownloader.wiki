@@ -8,7 +8,7 @@ dependencies {
 }
 ```
 
-#### II. Initialization
+#### II. Setup
 
 If you want to register your own customize components for FileDownloader please invoking `FileDownloader.setupOnApplicationOnCreate(application):InitCustomMaker` on the `Application#onCreate`, otherwise you just need invoke `FileDownloader.setup(Context)` anytime before using FileDownloader.
 
