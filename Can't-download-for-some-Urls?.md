@@ -13,4 +13,10 @@ We can't download the resource from the Url: http://web.dl.byfen.com/app/201631/
 ```
 task.addHeader("Referer", "http://web.dl.byfen.com/app/201631/1470281368903.apk");
 ```
+### 2. [Accept-Encoding](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Encoding)
+>  which request HTTP header advertises which content encoding, usually a compression algorithm, the client is able to understand
 
+For example, in this [issue](https://github.com/lingochamp/FileDownloader/issues/1049), we cannot get a right response until you add the request header like the following:
+```
+task.addHeader("Accept-Encoding", "gzip, deflate, br");
+```
