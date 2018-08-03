@@ -26,6 +26,7 @@
   - [NOT SUPPORT 302、307?](https://github.com/lingochamp/FileDownloader/wiki/NOT-SUPPORT-302%E3%80%81307..%3F)
   - [QA](https://github.com/lingochamp/FileDownloader/wiki/qa)
   - [processing callback frequency](https://github.com/lingochamp/FileDownloader/wiki/processing-callback-frequency)
+  - [Compatibility of Android O Background Service](https://github.com/lingochamp/FileDownloader/wiki/Compatibility-of-Android-O-Service)
 
 ##### Contribution
 - [Welcome PR](https://github.com/lingochamp/FileDownloader/wiki/Welcome-PR)
