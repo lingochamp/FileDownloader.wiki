@@ -7,6 +7,7 @@ From now on, FileDownloader support following components to be customized by you
 | Database | [FileDownloadDatabase][FileDownloadDatabase-java-link] | [DefaultDatabaseImpl][DefaultDatabaseImpl-java-link]
 | ConnectionCountAdapter | [ConnectionCountAdapter][ConnectionCountAdapter-java-link] | [DefaultConnectionCountAdapter][DefaultConnectionCountAdapter-java-link]
 | IdGenerator | [IdGenerator][IdGenerator-java-link] | [DefaultIdGenerator][DefaultIdGenerator-java-link]
+| ForegroundServiceConfig | [ForegroundServiceConfig][ForegroundServiceConfig-java-link] | [ForegroundServiceConfig][ForegroundServiceConfig-java-link]
 
 
 The default connection count strategy for each task, you can customize it through `ConnectionCountAdapter`:
@@ -16,6 +17,8 @@ The default connection count strategy for each task, you can customize it throug
 - three connections: file length [5MB, 50MB)
 - four connections: file length [50MB, 100MB)
 - five connections: file length [100MB, -)
+
+You can refer to [here](https://github.com/lingochamp/FileDownloader/wiki/Compatibility-of-Android-O-Service) to know about customizing [ForegroundServiceConfig][ForegroundServiceConfig-java-link].
 
 ### How to valid it?
 
@@ -53,3 +56,5 @@ If you want to use okhttp as your connection component, the simplest way is [thi
 [DefaultConnectionCountAdapter-java-link]: https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/connection/DefaultConnectionCountAdapter.java
 [IdGenerator-java-link]: https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/util/FileDownloadHelper.java#L55
 [DefaultIdGenerator-java-link]: https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/services/DefaultIdGenerator.java
+[ForegroundServiceConfig-java-link]:
+https://github.com/lingochamp/FileDownloader/blob/master/library/src/main/java/com/liulishuo/filedownloader/services/ForegroundServiceConfig.java
